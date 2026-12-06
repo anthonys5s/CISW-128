@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Game Shelf - My Video Game Collection</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Game Shelf</h1>
+    <p>Keep track of every video game you own. Add a game with its genre, edit it later, or remove it when you are done with it.</p>
+  </header>
+
+  <main>
+    <section class="add-box">
+      <h2>Add a Game</h2>
+      <div class="field">
+        <label for="title-input">Game Title</label>
+        <input type="text" id="title-input" placeholder="Example: Minecraft">
+      </div>
+      <div class="field">
+        <label for="genre-input">Genre</label>
+        <input type="text" id="genre-input" placeholder="Example: Sandbox">
+      </div>
+      <button class="add-btn" onclick="addItem()">Add Game</button>
+    </section>
+
+    <section>
+      <h2>My Collection</h2>
+      <ul id="item-list"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Game Shelf - CISW 128 Final Project</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
