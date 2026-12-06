@@ -1,5 +1,4 @@
-// UPDATE: changes the title and genre of one game.
-// The browser calls this at /api/update-item and sends { id: 5, title: "...", genre: "..." }
+//changes the title and genre of one game
 
 import { getDatabase } from "@netlify/database";
 
