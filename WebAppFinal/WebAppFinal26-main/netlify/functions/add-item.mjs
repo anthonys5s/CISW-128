@@ -1,5 +1,4 @@
-// CREATE: adds a new game to the database.
-// The browser calls this at /api/add-item and sends { title: "...", genre: "..." }
+//adds a new game to the database.
 
 import { getDatabase } from "@netlify/database";
 
