@@ -1,9 +1,9 @@
-# Tells Netlify where things live. You shouldn't need to change this.
+#Tells Netlify where things live.
 
 [build]
-  # The folder that gets published as your website
+  #The folder that gets published as your website
   publish = "src"
 
 [functions]
-  # The folder that holds your serverless functions (your "backend")
+  #The backend
   directory = "netlify/functions"
