@@ -1,5 +1,4 @@
-// DELETE: removes one item from the database.
-// The browser calls this at /api/delete-item and sends { id: 5 }
+//removes one item from the database
 
 import { getDatabase } from "@netlify/database";
 
