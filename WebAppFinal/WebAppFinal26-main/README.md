@@ -17,7 +17,6 @@
 
 **Netlify URL:** ADD YOUR NETLIFY LINK HERE
 
-**Known Issues:** None known.
 
 ---
 
