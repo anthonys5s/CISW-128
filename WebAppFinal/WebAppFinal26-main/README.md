@@ -16,6 +16,6 @@ Features:
 
 Where the Project Is: The project is inside the `WebAppFinal/WebAppFinal26-main` folder of this repo.
 
-Netlify URL: https://app.netlify.com/projects/cisw-128/overview
+Netlify URL: https://cisw-128-ujpg.netlify.app
 
 Known Issues: The entirety of netlify I couldnt for the life of me get working and wasted an entire night trying to fix it, the deployed site loads, but adding games doesnt work, the live database never created the items table, and The netlify deploy log said no pending migrations and the SQL console was read only. Everything works locally still but I hit a brick wall, it is 6:38am at the time of writing.
